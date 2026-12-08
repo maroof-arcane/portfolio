@@ -1,0 +1,90 @@
+*{
+    background-color:rgb(239, 235, 230);
+}
+#hi
+{
+    font-size:250%;
+    font-family:fantasy; color:rgb(59, 81, 95);
+    text-decoration: dotted underline 20% rgb(125, 97, 76);
+    position:absolute;
+    top:27%;
+    left:10.2%;
+}
+
+#name1
+{
+    font-size:300%;
+    font-family:Arial, Helvetica, sans-serif; color:rgb(143, 158, 130);
+    position:absolute;
+    top:37%;
+    left:10%;
+}
+
+#name
+{
+    font-size:300%;
+    font-family:Arial, Helvetica, sans-serif; color:rgb(122, 105, 133);
+    position:absolute;
+    top:37%;
+    left:15%;
+    
+}
+
+#std
+{
+    position:absolute;
+    top:44%;
+    left:10%;
+    background-color:rgb(92, 50, 55); color:rgb(255, 255, 255);
+}
+
+#paragraph{
+    font-size:medium;
+    font-family:cursive;
+    position:absolute;
+    top: 48%;
+    left:4%;
+}
+#button
+{
+
+    position: absolute;
+  top: 67%;
+  left:9.5%;
+}
+
+
+#my_image
+{
+  position: absolute;
+  top: 17.4%;
+  left: 64.2%;
+  width:420px;
+}
+#home{
+    position: absolute;
+    top:30.5%;
+    right:35.9%;
+   width:3.5%;
+}
+#profile
+{
+    position: absolute;
+    top:40%;
+    right:35.9%;
+    width:3.5%;
+}
+#book
+{
+    position: absolute;
+    top:50.5%;
+    right:35.9%;
+    width:3.5%;
+}
+#contact
+{
+    position:absolute;
+    top:60.5%;
+    right:35.9%;
+    width:3.5%;
+}

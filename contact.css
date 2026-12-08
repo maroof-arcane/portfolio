@@ -1,0 +1,81 @@
+*{
+    background-color:rgb(239, 235, 230);
+}
+#con
+{
+    position:absolute;
+    top:2%;
+    left:7.5%;
+    font-size:90px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;color:rgb(30, 33, 35);
+}
+#feel
+{
+    position:absolute;
+    top:19%;
+    left:9%;
+    font-size:23px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;color:rgb(222, 146, 4);
+}
+#pg
+{
+    position:absolute;
+    top:25%;
+    left:9%;
+    right:13%;
+    font-size:19px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;color:rgb(30, 33, 35);;
+}
+#web
+{
+    position:absolute;
+    top:40%;
+    left:15%;
+    width:200px;
+}
+#call
+{
+    position:absolute;
+    top:40%;
+    left:40%;
+    width:200px;
+}
+#mail
+{    
+    position:absolute;
+    top:40%;
+    left:65%;
+    width:200px;
+}
+#wb
+{
+    position:absolute;
+    top:65%;
+    left:18%;
+    font-family:cursive;color:rgb(30, 33, 35);
+    font-size:20px;
+}
+#cl
+{
+    position:absolute;
+    top:65%;
+    left:47%;
+    font-family:cursive;color:rgb(30, 33, 35);
+    font-size: 20px;
+}
+#ml
+{
+    position:absolute;
+    top:65%;
+    left:72%;
+    font-family:cursive;color:rgb(30, 33, 35);
+    font-size:20px;
+}
+#thk
+{
+     position:absolute;
+    top:83%;
+    left:24.6%;
+    font-family: Arial, sans-serif;color:rgb(65, 69, 71);
+    font-size:35px;
+}

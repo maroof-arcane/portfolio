@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Form</title>
+        <link rel="stylesheet" href="webform.css">
+    </head>
+    <body>
+        <header>
+            <section id="cont">
+                CONTACT ME
+                </section>
+        </header>
+            <main>
+
+              
+
+
+                <form action="webform.php" method="POST" enctype="multipart/form-data">
+                    <section id="ng">
+                        <label for="name">
+                        Name:
+                         </label>
+                        <br>
+                        <input type="text" name="name" id="name"  placeholder="fullname" size="31">
+                       
+                        <br>
+                        <br>
+                        <br>
+
+
+                        Gender:
+                        <br>
+                        <label for="gend1"> 
+                            <input type="radio" value="male" name="gender" id="gend1">
+                        Male
+                        </label>
+
+                        <label for="gend2">
+                            <input type="radio" value="female" name="gender" id="gend2">
+                            Female
+                        </label>
+
+
+                        <label for="gend3">
+                            <input type="radio" value="others" name="gender" id="gend3">Others
+                        </label>
+                        <br>
+                        <br>
+                        <br>
+
+                        <label for="gmail">
+                        Gmail:
+                        </label>
+                         <br>
+                        <input type="email" id="gmail" name="gmail" placeholder="gmail" size="31"> 
+                        <br>
+                        <br>
+                        <br>
+
+                        <label for="number">
+                            Phone no:
+                            </label>
+                            <br>
+                            <input type="tel" id="numb" name="number" placeholder="Phone no" size="31">
+                        <br>
+                        <br>
+                        <br>
+
+                        <label for=country>
+                            Select Country: 
+                        </label>
+                            <select name="country" size="1">
+                                <option value="0">Choose Country</option>
+                                <option value="Nepal">Nepal</option>
+                                <option value="India">India</option>
+                                <option value="China">China</option>
+                                <option value="Japan">
+                                    Japan
+                                </option>
+                                <option  value="America">
+                                    America
+                                </option>
+                            </select>
+                        <br>
+                        <br>
+                        <br>
+                        <label for="photo">
+                            Choose Photo:
+                             </label> 
+                            <br>
+                            <input type="file" name="photo">
+                        <br>
+                        <br>
+                        <br>
+                        <label for="text">
+                            Reason:
+                            </label>
+                            <br>
+                            <textarea name="reason" id="text" rows="5" cols="30" placeholder="Describe reason."></textarea>
+                        <br>
+                        <br>
+                        <a href=index.html><input style="background-color:rgb(50, 65, 86);color:white;" type="button"  value="Home"></a>
+                        <input style="background-color:red;color:white;" type="submit" value="Submit">
+                        <input style="background-color:green;color:white;" type="reset" value="Reset">
+                        <a href="contactinfo.php"><input style="background-color:rgb(131, 49, 175);color:rgb(255, 255, 255);" type="button" value="See who have contacted"> </a>
+                    </section>
+                    <div>
+                         <video id="vid" width="250" height="250" autoplay muted loop><source src="logic.mp4" type="video/mp4"></video>
+                    </div>
+
+                </form>
+            </main>
+    </body>
+</html>

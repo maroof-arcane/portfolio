@@ -1,0 +1,13 @@
+*{
+    background-color:rgb(239, 235, 230);
+}
+#marqu
+{
+    position:absolute;
+    top:45%;
+    left:4%;
+    right:4%;
+    font-size:220%;
+    font-family:Arial, Helvetica, sans-serif; color:rgba(64, 76, 117, 0.329);
+    font-weight:bolder;
+}

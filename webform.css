@@ -1,0 +1,46 @@
+*{
+    background-color:rgb(239, 235, 230);
+}
+#lin
+{
+    position:absolute;
+    top:0%;
+    left:28.3%;
+    height:100%;
+    width:4px;
+    background-color:rgb(255, 255, 255);
+}
+#linh
+{
+    position:absolute;
+    top:10%;
+    left:28.3%;
+    height:4px;
+    width:71.5%;
+    background-color:rgb(255, 255, 255);
+    
+}
+#cont
+{
+    position:absolute;
+    top:2%;
+    left:30%;
+    font-size:40px;
+    font-weight: bolder;
+    font-family:Arial, Helvetica, sans-serif;color:rgb(17, 6, 6);
+}
+#ng
+{
+    position:absolute;
+    top:15%;
+    left:31%;
+    font-size:20px;color:rgb(17, 6, 6);
+}
+
+#vid
+{
+    position:absolute;
+    width:500px;
+    right:5%;
+    top:10%;
+}
